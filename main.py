@@ -12,8 +12,8 @@ import os
 # The one-liner. One line, about being lazy, under the 200-character cap.
 LINE = (
     "My to-do list has just one item left: 'write a to-do list.' "
-    "I've been putting it off for six years, "
-    "which I consider excellent time management."
+    "I've been putting it off for six years — "
+    "my longest-running project, and my most successful one."
 )
 
 
